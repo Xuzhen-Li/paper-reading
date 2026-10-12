@@ -8,7 +8,7 @@
 
 斜杠命令是 `/paper-reading` 或 `/精读`。能读本仓库 `paper-reading/SKILL.md`、又能跑本仓 Python 脚本的代理，遵循同一套步骤。不需要为个别产品单独做安装器。细则见 [USAGE.md](USAGE.md) 和 `paper-reading/SKILL.md`。
 
-下面是主案例笔记渲染之后的板块，不是期刊 PDF 的整页截图。完整笔记在 [note.md](examples/2023-dong-grapevine-dual-domestication/note.md)。图里若出现 Fig. 1，使用了笔记已有的正文裁切，来源见 [SOURCES.md](examples/2023-dong-grapevine-dual-domestication/figures/SOURCES.md)。
+下面是主案例笔记渲染之后的板块，不是期刊 PDF 的整页截图。完整笔记在 [note.md](examples/2023-dong-grapevine-dual-domestication/note.md)。图里若出现 Fig. 1，使用了笔记已有的正文主图裁切，来源见 [SOURCES.md](examples/2023-dong-grapevine-dual-domestication/figures/SOURCES.md)。
 
 ![速览卡](examples/2023-dong-grapevine-dual-domestication/preview/01-skim-card.png)
 

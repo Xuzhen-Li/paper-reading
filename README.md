@@ -8,7 +8,7 @@ Turns one research PDF into a Chinese illustrated reading note. Your PDF library
 
 Slash commands are `/paper-reading` or `/精读`. Any agent that can read `paper-reading/SKILL.md` and run this repository's Python scripts follows the same steps. There is no separate installer for other products. Details are in [USAGE.md](USAGE.md) and `paper-reading/SKILL.md`.
 
-The pictures below are sections of the rendered demo note, not a journal page crop. The full note is [note.md](examples/2023-dong-grapevine-dual-domestication/note.md). If Fig. 1 appears in the pictures, it uses text crops from the existing note; for sources, see [SOURCES.md](examples/2023-dong-grapevine-dual-domestication/figures/SOURCES.md).
+The pictures below are sections of the rendered demo note, not a journal page crop. The full note is [note.md](examples/2023-dong-grapevine-dual-domestication/note.md). If Fig. 1 appears in the pictures, it uses main-text figure crops from the existing note; for sources, see [SOURCES.md](examples/2023-dong-grapevine-dual-domestication/figures/SOURCES.md).
 
 ![skim card](examples/2023-dong-grapevine-dual-domestication/preview/01-skim-card.png)
 
